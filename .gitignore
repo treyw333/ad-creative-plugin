@@ -1,0 +1,13 @@
+# macOS
+.DS_Store
+
+# API keys and local settings
+*.local.md
+*.local.json
+
+# Editor files
+*.swp
+*.swo
+*~
+.vscode/
+.idea/

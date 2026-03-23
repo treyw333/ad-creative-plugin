@@ -1,0 +1,14 @@
+{
+  "name": "ad-creative",
+  "description": "Generate scroll-stopping Facebook and Instagram ad copy and images. Includes two skills: ad-copy (5 angles x 3 lengths of direct response copy) and ad-image (Gemini-powered visual generation with QA). Built for digital agencies marketing services to local businesses.",
+  "version": "1.0.0",
+  "author": {
+    "name": "Trey Wesson"
+  },
+  "license": "MIT",
+  "keywords": ["ads", "facebook", "instagram", "meta", "ad-copy", "ad-image", "creative", "marketing", "agency"],
+  "skills": [
+    "./.claude/skills/ad-copy",
+    "./.claude/skills/ad-image"
+  ]
+}
